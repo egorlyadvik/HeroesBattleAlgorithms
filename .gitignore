@@ -1,0 +1,25 @@
+# Build output
+out/
+*.class
+*.log
+
+# macOS
+.DS_Store
+._*
+
+# Shared IntelliJ IDEA settings
+.idea/*
+!.idea/misc.xml
+!.idea/modules.xml
+!.idea/artifacts/
+.idea/artifacts/*
+!.idea/artifacts/heroes_student_task_jar.xml
+!.idea/libraries/
+.idea/libraries/*
+!.idea/libraries/heroes_task_lib_1_0_SNAPSHOT.xml
+*.iml
+!heroes_student_task.iml
+
+# Project dependencies and game module
+!libs/*.jar
+!release/obf.jar
